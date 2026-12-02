@@ -1,0 +1,3 @@
+Laboratory work 11.1 - Text files (Variant 8).
+This file helps check whether all letters of the word
+can be found across different lines of text.
